@@ -41,7 +41,7 @@
 import { ref, onMounted } from 'vue'
 
 // ========== 配置你的 Worker 地址 ==========
-const API_BASE_URL = 'https://你的worker名称.你的子域.workers.dev'
+const API_BASE_URL = 'https://quote-worker.jifang090.workers.dev'
 // =======================================
 
 const currentQuote = ref(null)
